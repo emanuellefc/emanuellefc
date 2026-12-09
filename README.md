@@ -1,6 +1,9 @@
 <table align="center">
   <tr>
     <td align="center" valign="middle">
+      <img src="./gifs/batendo-cabeca.gif" width="250" alt="GIF homem batendo a cabeça" />
+    </td>
+    <td align="center" valign="middle">
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=1E8293&center=true&vCenter=true&width=560&height=45&lines=Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%7C+IFNMG" alt="Apresentação" />
       <br />
       <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=339933&center=true&vCenter=true&width=560&height=40&lines=%24+docker+run+-d+frontend-stack" alt="Comandos" />
