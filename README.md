@@ -28,7 +28,7 @@
         <tr>
           <td align="center">
             <br />
-            <b>Frontend</b><br /><br />
+            <b>Frontend</b><br/><br/>
             <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend" />
             <br /><br />
           </td>
@@ -40,6 +40,9 @@
 
 ---
 
+<a href="https://www.credly.com/users/adriano-prates" title="Networking Basics"><img src="" alt="Networking Basics" width="80" height="80"></a>
+
+---
 ## Entre em contato
 
 <p align="left">
