@@ -43,7 +43,7 @@
 
 ---
 
-<a href="https://www.credly.com/users/emanuellefc" title="Networking Basics"><img src="" alt="Networking Basics" width="80" height="80"></a>
+<a href="https://www.credly.com/users/emanuellefc" title="Networking Basics"><img src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Networking Basics" width="80" height="80"></a>
 
 ---
 ## Entre em contato
