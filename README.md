@@ -43,7 +43,7 @@
 
 ---
 
-<a href="https://www.credly.com/users/adriano-prates" title="Networking Basics"><img src="" alt="Networking Basics" width="80" height="80"></a>
+<a href="https://www.credly.com/users/emanuellefc" title="Networking Basics"><img src="" alt="Networking Basics" width="80" height="80"></a>
 
 ---
 ## Entre em contato
